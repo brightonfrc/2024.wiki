@@ -1,1 +1,27 @@
-Welcome to the 2024 wiki!
+# 🦾_/\\🧑‍💻 Brighton <abbr title="FIRST Robotics Competition">FRC</abbr> Programmers' Wiki
+
+> If you have a question not covered here, please mention it to fellow team members.
+
+## [Skip to Advanced Section](#advanced--specific)
+
+## Do you have free time?
+### 🎉 Our team survives from ideas grown over many years in the team. Please **contribute anything you've learned into this wiki** by [adding pages to / editing this wiki - click here to see how.](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) <sub><sup>Even if it's not styled well (but that would be preferable), any contribution is welcomed - just let other members know and we'll make it easier to reach.</sup></sub>
+
+---
+
+## Competition-Specific Advice
+### Create a page and link it here when we have any competitions.
+
+## Everyday Resources
+### [📃 Documentation](https://github.com/BrightonFRC/2024/wiki/Documentation)
+
+## Getting Started
+### 1. [:octocat: Joining on GitHub](https://github.com/BrightonFRC/2024/wiki/Joining-on-GitHub)
+### 2. [☕ Learn Java](https://github.com/BrightonFRC/2024/wiki/Learn-Java)
+### 3. [💻 Setting up the Development Environment](https://github.com/BrightonFRC/2024/wiki/Setting-Up-The-Development-Environment)
+## Writing Code
+### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2024/wiki/Saving-and-Uploading-Code)
+## Organisation
+### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2024/wiki/Using-GitHub-Projects)
+## Advanced / Specific
+TODO: More specific ways of doing things, explanations of theory, and coverage of certain themes (eg. Computer Vision) for helping future years and/or our public reputation and outreach awards.
