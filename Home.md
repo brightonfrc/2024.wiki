@@ -1,4 +1,4 @@
-# 🦾_/\\🧑‍💻 Brighton <abbr title="FIRST Robotics Competition">FRC</abbr> Programmers' Wiki
+# 🦾_/\\🧑‍💻👩‍💻 Brighton <abbr title="FIRST Robotics Competition">FRC</abbr> Programmers' Wiki
 
 > If you have a question not covered here, please mention it to fellow team members.
 
