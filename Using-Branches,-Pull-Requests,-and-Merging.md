@@ -6,8 +6,8 @@
 
 |Table of Contents|
 |---|
-|[Our Flow: Coding](#our-general-flow)|
-|[Our Flow: Testing / Bug Fixing]()|
+|[Our Flow: Coding](#our-flow-coding)|
+|[Our Flow: Testing / Bug Fixing](#our-flow-testing--bug-fixing)|
 |[(Advanced) Updating a feature's branch with code from the `main` branch](#updating-a-features-branch-with-code-from-the-main-branch)|
 
 ## Our Flow: Coding
@@ -30,7 +30,7 @@ Here's an in-depth visual explanation of our approach, and this is how you shoul
 |![image](https://github.com/brightonfrc/2024/assets/69071853/a6d8351d-7fd2-40f4-b184-010f5827b74a)|We will never merge code to the `main` branch without testing (unless we're rushing in a competition). The `main` branch should only contain tested, production-ready code so drivers can use our latest features whenever they want without bugs.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/b49246d2-f26a-4731-a083-24e67a4adefc)|To find the list of pull requests, navigate to the code repository (please check it is the off-season one if applicable) and under the "Pull Requests" tab click the name of the feature you want to test.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/d3dffe23-3aa9-414d-845b-5ccf4323abe9) and repeat for each file.<br/>![image](https://github.com/brightonfrc/2024/assets/69071853/d1dc0d26-1ade-426f-b07c-7021aa52006f)|Only if "This branch has conflicts that must be resolved" shows up, click "Resolve Conflicts", and for each file keep only one version of the code for each instance of the yellow-highlighted-line-numbers and then click "Mark as resolved". When you have done this for all files, click "Commit merge", and ensure that you commit these changes into your feature branch if you are given the option. Click the "Pull" button in GitHub Desktop.|
-|![image](https://github.com/brightonfrc/2024/assets/69071853/5284f536-639e-4610-b156-5b8718997f29)|***Before merging the pull request,*** you must run the code on the robot, and commit any bug fixes to the feature branch with GitHub Desktop. Click "Push" on GitHub Desktop to upload your bug fixes, and when you reload the pull request page the bug-fix commits should be visible.|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/5284f536-639e-4610-b156-5b8718997f29)|***Before merging the pull request,*** you must [run the code on the robot (see here for how to test)](https://github.com/brightonfrc/2024/wiki/Running-Code-on-the-Robot), and commit any bug fixes to the feature branch with GitHub Desktop. Click "Push" on GitHub Desktop to upload your bug fixes, and when you reload the pull request page the bug-fix commits should be visible.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/3edebfd4-4202-4171-a752-e833fed7b384)|If necessary, write notes by commenting on the pull request. If for some reason this pull request does nothing, explain why then click "Close with comment" to delete it. This should rarely be needed.|
 |![image](https://github.com/brightonfrc/2024/assets/69071853/2bbe1aaa-a76d-4d69-b682-e31824add8dc)|Once all bugs have been fixed and each part of the code has been thoroughly tested on an actual robot, click "Merge pull request" and "Confirm merge". This moves your code to the production-ready tested `main` branch. Then, drag the task into the "Done" section of the GitHub Project.|
 
