@@ -21,7 +21,7 @@
 ### 3. [💻 Setting up the Development Environment](https://github.com/BrightonFRC/2024/wiki/Setting-Up-The-Development-Environment)
 ## Writing Code
 ### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2024/wiki/Saving-and-Uploading-Code)
-### 2. [🌳 What are Branches?](https://github.com/BrightonFRC/2024/wiki/What-are-Branches)
+### 2. [🌳 Using-Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2024/wiki/Using-GitHub-Projects)
 ## Advanced / Specific
