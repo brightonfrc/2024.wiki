@@ -23,5 +23,4 @@ Please ensure you are on the right branch for your feature first ([here's how to
 5. Click **Push origin** to upload your changes.
 > ![image](https://user-images.githubusercontent.com/69071853/202843163-8fa562f8-d7e3-47d1-a774-b68691349a04.png)
 
-6. You should see your changes ("commits") here:
-> https://github.com/BrightonFRC/2024/commits
+6. You should see your changes ("commits") on the repository at GitHub.com.
