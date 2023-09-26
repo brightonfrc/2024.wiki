@@ -2,7 +2,7 @@
 
 Once you have made changes to the code, please follow the instructions below to upload them. Make sure you have [joined the GitHub organisation](https://github.com/BrightonFRC/2024/wiki/Joining-on-GitHub) and [set up the development environment](https://github.com/BrightonFRC/2024/wiki/Setting-Up-The-Development-Environment). 
 
-Please ensure you are on the right branch for your feature first ([here's how to create one](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)). You will get errors if you try to commit directly to the `main` branch. 😢
+***Please ensure you are on the right branch for your feature first ([here's how to create one](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)). You will get errors if you try to commit directly to the `main` branch. 😢***
 > ![image](https://github.com/brightonfrc/2024/assets/69071853/efb11308-557e-4c10-b33c-1b77d5fdd566)
 
 1. Open **GitHub Desktop**, and **Fetch origin** in the top bar.
