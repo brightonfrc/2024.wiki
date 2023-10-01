@@ -10,6 +10,6 @@ The FRC uses a **strictly-typed, object-oriented** programming language called *
 * ⭐ [Declaring Variables](https://dev.java/learn/creating-variables-and-naming-them/) - This is slightly different to Python/JavaScript due to strict types.
 * [Wrapping Up Operators](https://dev.java/learn/summary-of-operators/)
   * `myCar instanceof Vehicle` will only return `true` if `myCar` is an instance of a `Vehicle` or of a class which `extends Vehicle`
-* ⭐ [Control Structures](https://dev.java/learn/control-flow-statements/) - `if`; `else`; `while`; `for`
+* ⭐ [Control Structures](https://dev.java/learn/language-basics/controlling-flow/) - `if`; `else`; `while`; `for`
 * [Switch Statements](https://dev.java/learn/branching-with-switch-statements/)
 * Google - Please ensure you are looking for the FRC (not FTC) and the Java WPILib setup (not C++ or LabView).
