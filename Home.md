@@ -26,5 +26,5 @@
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2024/wiki/Using-GitHub-Projects)
 ## Advanced / Specific
-### 1. [Color sensor](https://github.com/brightonfrc/2024/wiki/Color-sensor#color-sensor-useful-info)
+### 1. [Color sensor🎨](https://github.com/brightonfrc/2024/wiki/Color-sensor#color-sensor-useful-info)
 TODO: More specific ways of doing things, explanations of theory, and coverage of certain themes (eg. Computer Vision) for helping future years and/or our public reputation and outreach awards.
