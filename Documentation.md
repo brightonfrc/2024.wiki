@@ -1,4 +1,4 @@
-# Documentation
+# 📃 Documentation
 
 ## Most Useful
 * [WPILib](https://docs.wpilib.org/) - This is the library that basically every FRC team, including us, uses. Please use it for finding code snippets, learning techniques, and less-programming-heavy stuff like wiring.
