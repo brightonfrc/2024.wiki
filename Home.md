@@ -23,6 +23,7 @@
 ### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2024/wiki/Saving-and-Uploading-Code)
 ### 2. [🌳 Using Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
 ### 3. [🔌 Running code on the robot](https://github.com/BrightonFRC/2024/wiki/Running-Code-on-the-Robot)
+### 4. [🧊 Simulating your code at home [UNFINISHED]](https://github.com/BrightonFRC/2024/wiki/Simulating-Your-Code-At-Home)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/BrightonFRC/2024/wiki/Using-GitHub-Projects)
 ## Advanced / Specific
