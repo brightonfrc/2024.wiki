@@ -1,5 +1,7 @@
 *Shortcuts:* |[🧑‍💻 `Code`](https://github.com/BrightonFRC/2024)|[🏠 `Wiki Home`](https://github.com/BrightonFRC/2024/wiki)|[🧾 `WPILib Docs`](https://docs.wpilib.org/)|[❔ `Chief Delphi Forums`](https://www.chiefdelphi.com/)|[☑️ `Project`](https://github.com/orgs/brightonFRC/projects/2)
 -|-|-|-|-|-
+
+
 Useful links:
 https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/package-summary.html
 https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/SwerveDriveOdometry.html
