@@ -2,10 +2,10 @@
 -|-|-|-|-|-
 
 
-Useful links:
-https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/package-summary.html
-https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/SwerveDriveOdometry.html
-https://docs.wpilib.org/en/stable/docs/software/hardware-apis/sensors/gyros-software.html
+* Useful links:
+1. https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/package-summary.html
+2. https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/math/kinematics/SwerveDriveOdometry.html
+3. https://docs.wpilib.org/en/stable/docs/software/hardware-apis/sensors/gyros-software.html
 
 1. What is odometry?
 > Odometry is the process of using data from sensors to allow the robot to know where its current position is. 
