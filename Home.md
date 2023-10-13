@@ -29,3 +29,4 @@
 ## Advanced / Specific
 ### 1. [Color sensor🎨](https://github.com/brightonfrc/2024/wiki/Color-sensor#color-sensor-useful-info)
 TODO: More specific ways of doing things, explanations of theory, and coverage of certain themes (eg. Computer Vision) for helping future years and/or our public reputation and outreach awards.
+### 2. [Swerve Drive Odometry![](https://www.google.com/imgres?imgurl=https%3A%2F%2Fthumbs.dreamstime.com%2Fz%2Fhiking-map-icon-cartoon-hiking-map-vector-icon-web-design-isolated-white-background-hiking-map-icon-cartoon-style-131771194.jpg&tbnid=9i7hyZ6YmBYQaM&vet=12ahUKEwi9gYzF5fOBAxVNnCcCHdqNAvcQMygAegQIARBG..i&imgrefurl=https%3A%2F%2Fwww.dreamstime.com%2Fhiking-map-icon-cartoon-hiking-map-vector-icon-web-design-isolated-white-background-hiking-map-icon-cartoon-style-image131771194&docid=wAlgEE4FziQhOM&w=1600&h=1689&itg=1&q=hiking%20map%20cartoon&ved=2ahUKEwi9gYzF5fOBAxVNnCcCHdqNAvcQMygAegQIARBG)]
