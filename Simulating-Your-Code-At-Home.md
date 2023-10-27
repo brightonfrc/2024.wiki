@@ -12,7 +12,7 @@ This year, we're trying out [Autodesk Synthesis](https://synthesis.autodesk.com/
 Please follow [the instructions on this linked page](https://synthesis.autodesk.com/download.html).
 
 ## Preparing a robot
-1. Open Synthesis and click **"Launch Simulator"**, **"Singleplayer"**, then **"Practise Mode"**. Select the **"FRC Field 2022_v4"**.
+1. Open Synthesis and click **"Launch Simulator"**, **"Singleplayer"**, then **"Practice Mode"**. Select the **"FRC Field 2022_v4"**.
 
 |Open Navigation Bar|Navigation Bar|MultiBot/Robot Switcher|Moving the Robot|`leftDrive` RoboRIO configuration|`rightDrive` RoboRIO configuration|
 |-|-|-|-|-|-|
@@ -37,7 +37,7 @@ When you close and re-open Synthesis, you will have to repeat steps 1 to 3 but t
 wpi.sim.envVar("HALSIMWS_HOST", "127.0.0.1")
 wpi.sim.addWebsocketsClient().defaultEnabled = true
 ```
-2. With Synthesis open and set up as above, **in WPILib VS Code** use `Ctrl+P` to open the Command Palette and type "Simulate Robot Code". Ensure all of **"Sim Websockets Client"**, **"Use Real DriverStation"**, and **"Sim GUI"** are ticked, then click **"OK"**.
+2. With Synthesis open and set up as above, **in WPILib VS Code** use `Ctrl+Shift+P` to open the Command Palette and type "Simulate Robot Code". Ensure all of **"Sim Websockets Client"**, **"Use Real DriverStation"**, and **"Sim GUI"** are ticked, then click **"OK"**.
 
 <details>
 <summary>  3. If you are using a joystick in your code (i.e. it is teleoperated, meaning driver-controlled), click here. </summary>
