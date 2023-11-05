@@ -1,0 +1,48 @@
+Please contribute any general problems you encounter here and/or any solutions to the questions below by clicking "Edit" in the top-right corner, then let us know on MS Teams. Any longer tutorials/explanations should go in their own pages.
+<!--
+❗Editing Template: To add a question, please copy the format below, up to but not including the "--​>" to the bottom of this page, and replace the [blah]s with your question. The [⚠️TODO] parts do not need to be filled in until an answer is found.❗
+
+## [Problem Title]
+
+[Problem Situation and Description]
+```
+[Code Snippet goes between ```s if needed]
+```
+
+<details><summary><b>Solution[⚠️TODO: Remove this [...] once answered]</b> (click)</summary><br/>
+
+The reason was [⚠️TODO] Here's how to fix it:
+1. [⚠️TODO]
+2. [⚠️TODO]
+
+</details>
+
+-->
+# 🤔 Common Bugs and FAQs
+
+## Build fails as could not find main Gradle class
+
+When trying to build robot code in WPILib VS Code, the output gives this error:
+```
+Error: Could not find or load main class org.gradle.wrapper.GradleWrapperMain
+Caused by: java.lang.ClassNotFoundException: org.gradle.wrapper.GradleWrapperMain
+```
+
+<details><summary><b>Solution</b> (click)</summary><br/>
+
+The reason was that a folder named in non-English letters contained the code folder. Here's how to fix it:
+
+1. Press `Ctrl`+`Shift`+`'` in WPILib VS Code. A terminal should open.
+![image](https://github.com/brightonfrc/2024/assets/69071853/714eb8f5-3383-4ff8-97fd-d7601ca8e31a)
+
+2. The file path will contain non-English characters, and that is the cause of the bug. Navigate in File Explorer to the parent folder of the path, selecting the folder the path refers to. This is your cloned version of the GitHub repository (the code).
+![image](https://github.com/brightonfrc/2024/assets/69071853/164f3ef3-ec4d-4254-8eef-4ab507f01b1a)
+
+3. Close GitHub Desktop if it is open and close WPILib VS Code. Now, either rename the non-English folder (汉字 here) or move (don't copy) the code folder (2023-offseason) to another folder so the path shown at the top of File Explorer consists of only letters, numbers, spaces, `-`s, `_`s, etc.
+![image](https://github.com/brightonfrc/2024/assets/69071853/3c64d789-4546-4c23-b37d-de413667eae4)
+
+4. Open GitHub Desktop and switch to the Robotics repository (2023-offseason here). Click "Locate" on the error message that shows up and select the new location of the code folder.
+5. Open WPILib VS Code, press Ctrl+K then Ctrl+O to open a folder, then select the new location of the code folder again.
+![image](https://github.com/brightonfrc/2024/assets/69071853/e9e43f01-6937-4579-8d32-a1818a5c8716)
+
+</details>
