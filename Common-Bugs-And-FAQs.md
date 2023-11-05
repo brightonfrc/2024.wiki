@@ -1,3 +1,5 @@
+# 🤔 Common Bugs and FAQs
+
 Please contribute any general problems you encounter here and/or any solutions to the questions below by clicking "Edit" in the top-right corner, then let us know on MS Teams. Any longer tutorials/explanations should go in their own pages.
 <!--
 ❗Editing Template: To add a question, please copy the format below, up to but not including the "--​>" to the bottom of this page, and replace the [blah]s with your question. The [⚠️TODO] parts do not need to be filled in until an answer is found.❗
@@ -18,7 +20,7 @@ The reason was [⚠️TODO] Here's how to fix it:
 </details>
 
 -->
-# 🤔 Common Bugs and FAQs
+---
 
 ## Build fails as could not find main Gradle class
 
