@@ -14,6 +14,7 @@
 
 ## Everyday Resources
 ### [📃 Documentation](https://github.com/BrightonFRC/2024/wiki/Documentation)
+### [🤔 Common Bugs And FAQs](https://github.com/BrightonFRC/2024/wiki/Common-Bugs-And-FAQs)
 
 ## Getting Started
 ### 1. [:octocat: Joining on GitHub](https://github.com/BrightonFRC/2024/wiki/Joining-on-GitHub)
