@@ -5,9 +5,11 @@
 2. Open the Command Palette using the keyboard shortcut `Ctrl`+`Shift`+`P`, then enter "Build Robot Code". Fix any bugs if it fails, and let it download any dependencies while online.
 3. Ensure all of the hardware is wired correctly using the [wiring diagram](https://docs.wpilib.org/en/stable/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Turn the robot on by closing the circuit at the circuit breaker, and wait for it to initialise.
 
+> [🚨 For safety rules and hardware-specific notes please see this page.](https://github.com/BrightonFRC/2024/wiki/Wiring-And-Running-Robot)
+
 |Change Branch on GitHub Desktop|Wiring Diagram|
 |-|-|
-|![image](https://github.com/brightonfrc/2024/assets/69071853/88ca80ca-8a38-4037-b880-8f4ccf2becd7)|![Wiring Diagram](https://www.chiefdelphi.com/uploads/default/optimized/3X/0/7/07eae20cc0af8fcd81ab670f9fa37f92630e9069_2_1380x920.png)<br/><em>Diagram courtesy of FRC® Team 3161 and Stefen Acepcion.</em>|
+|![image](https://github.com/brightonfrc/2024/assets/69071853/88ca80ca-8a38-4037-b880-8f4ccf2becd7)|![Wiring Diagram](https://github.com/brightonfrc/2024/assets/69071853/734fdf86-9eb3-4012-b0c4-ee87baa4412f)|
 
 4. Connect the RoboRIO on the robot by USB, or connect to the robot's WiFi network (currently `8173-UntitledSpaceCraft`) on your computer.
 5. Open the Command Palette using the keyboard shortcut `Ctrl`+`Shift`+`P`, then enter "Deploy Robot Code".
