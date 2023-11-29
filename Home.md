@@ -16,11 +16,13 @@
 ### [📃 Documentation](https://github.com/BrightonFRC/2024/wiki/Documentation)
 ### [🤔 Common Bugs And FAQs](https://github.com/BrightonFRC/2024/wiki/Common-Bugs-And-FAQs)
 ### [🚨 Wiring And Running Robot (including Safety Rules)](https://github.com/BrightonFRC/2024/wiki/Wiring-And-Running-Robot)
+### [🎓 Independent Learning for FRC](https://github.com/BrightonFRC/2024/wiki/Independent-Learning-For-FRC)
 
 ## Getting Started
 ### 1. [:octocat: Joining on GitHub](https://github.com/BrightonFRC/2024/wiki/Joining-on-GitHub)
 ### 2. [☕ Learn Java](https://github.com/BrightonFRC/2024/wiki/Learn-Java)
 ### 3. [💻 Setting up the Development Environment](https://github.com/BrightonFRC/2024/wiki/Setting-Up-The-Development-Environment)
+
 ## Writing Code
 ### 1. [💾 Saving and Uploading Code](https://github.com/BrightonFRC/2024/wiki/Saving-and-Uploading-Code)
 ### 2. [🌳 Using Branches, Pull Requests, and Merging](https://github.com/BrightonFRC/2024/wiki/Using-Branches,-Pull-Requests,-and-Merging)
