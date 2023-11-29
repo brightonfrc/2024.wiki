@@ -39,11 +39,12 @@ https://store.ctr-electronics.com/software/
 7. Let WPILib make a build. This build might fail, but it doesn't really matter (I don't think). Then check that you can import the necessary classes.
 
 </details>
+
+
 ## Uninstalling a vendor library
 
 If for whatever reason you realise you don't need a vendor library, here is how to uninstall it
 ```
-[Code Snippet goes between ```s if needed]
 ```
 
 <details><summary><b>Solution</b> (click)</summary><br/>
