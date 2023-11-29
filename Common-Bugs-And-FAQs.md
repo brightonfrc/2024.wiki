@@ -44,8 +44,6 @@ https://store.ctr-electronics.com/software/
 ## Uninstalling a vendor library
 
 If for whatever reason you realise you don't need a vendor library, here is how to uninstall it
-```
-```
 
 <details><summary><b>Solution</b> (click)</summary><br/>
 
@@ -89,8 +87,7 @@ The reason was that a folder named in non-English letters contained the code fol
 ## Installing the CTRE motor controller
 
 When trying to write code that uses the WPI_TalonFX class, an error is raised saying "WPI_TalonFX cannot be resolved to type"
-```
-```
+
 
 <details><summary><b>Solution</b> (click)</summary><br/>
 
