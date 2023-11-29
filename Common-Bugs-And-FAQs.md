@@ -21,6 +21,20 @@ The reason was [⚠️TODO] Here's how to fix it:
 
 -->
 ---
+## [Installing a vendor library]
+
+[Problem Situation and Description]
+```
+[Code Snippet goes between ```s if needed]
+```
+
+<details><summary><b>Solution</b> (click)</summary><br/>
+
+The reason was that you need a vendor library to use certain imports. Here's how to fix it:
+1. Download the vendor library. This can be found online. For example, the link for the CTRE Phoenix vendor library is (will continue later)
+2. [⚠️TODO]
+
+</details>
 
 ## Build fails as could not find main Gradle class
 
