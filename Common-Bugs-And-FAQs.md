@@ -39,6 +39,23 @@ https://store.ctr-electronics.com/software/
 7. Let WPILib make a build. This build might fail, but it doesn't really matter (I don't think). Then check that you can import the necessary classes.
 
 </details>
+## Uninstalling a vendor library
+
+If for whatever reason you realise you don't need a vendor library, here is how to uninstall it
+```
+[Code Snippet goes between ```s if needed]
+```
+
+<details><summary><b>Solution</b> (click)</summary><br/>
+
+Here's how to fix it:
+1. Go to WPILib
+2. Right click build.gradle (just under .gitignore
+3. Select "manage vendor libraries"
+4. Select "manage current libraries"
+5. Select the boxes for the library that you want to uninstall
+
+</details>
 
 ## Build fails as could not find main Gradle class
 
@@ -65,4 +82,19 @@ The reason was that a folder named in non-English letters contained the code fol
 5. Open WPILib VS Code, press Ctrl+K then Ctrl+O to open a folder, then select the new location of the code folder again.
 ![image](https://github.com/brightonfrc/2024/assets/69071853/e9e43f01-6937-4579-8d32-a1818a5c8716)
 
+</details>
+## Installing the CTRE motor controller
+
+When trying to write code that uses the WPI_TalonFX class, an error is raised saying "WPI_TalonFX cannot be resolved to type"
+```
+```
+
+<details><summary><b>Solution[⚠️TODO: Remove this [...] once answered]</b> (click)</summary><br/>
+
+The reason was you have not installed the CTRE Phoenix library. Here's how to fix it:
+1. Go to https://store.ctr-electronics.com/software/
+2. Download the Phoenix FrameWork Installer
+3. When your system tells you that it has an "unknown publisher", select "More info" and choose to trust it anyway. (Not sure about Mac, but probably some similiar process)
+4. Follow the instructions on the installer. When in doubt about whether you need to download one of the options prompted, just download it. There is always an option to uninstall it later. 
+5. Follow the instructions in "Installing a vendor library" to install the vendor library into WPILib VSCode. 
 </details>
