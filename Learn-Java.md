@@ -1,4 +1,7 @@
 # ☕ Learn Java
+
+> [For Robotics rather than Java learning resources, click here.](https://github.com/BrightonFRC/2024/wiki/Independent-Learning-For-FRC)
+
 The FRC uses a **strictly-typed, object-oriented** programming language called **Java**. Although it may look very different to other languages at first, the FRC is a perfect opportunity to use its power in making large-scale projects! Here are some good tutorials on Java in general:
 
 > A ⭐ is next to the each of the most important sections.
