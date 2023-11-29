@@ -83,13 +83,15 @@ The reason was that a folder named in non-English letters contained the code fol
 ![image](https://github.com/brightonfrc/2024/assets/69071853/e9e43f01-6937-4579-8d32-a1818a5c8716)
 
 </details>
+
+
 ## Installing the CTRE motor controller
 
 When trying to write code that uses the WPI_TalonFX class, an error is raised saying "WPI_TalonFX cannot be resolved to type"
 ```
 ```
 
-<details><summary><b>Solution[⚠️TODO: Remove this [...] once answered]</b> (click)</summary><br/>
+<details><summary><b>Solution</b> (click)</summary><br/>
 
 The reason was you have not installed the CTRE Phoenix library. Here's how to fix it:
 1. Go to https://store.ctr-electronics.com/software/
