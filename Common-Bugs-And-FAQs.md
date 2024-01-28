@@ -32,7 +32,7 @@ The reason was that you need a vendor library to use certain imports. Here's how
 https://store.ctr-electronics.com/software/
 
 2. Go to WPILib
-3. Right click build.gradle (just under .gitignore
+3. Right click build.gradle (just under .gitignore)
 4. Select "manage vendor libraries"
 5. Select "Install new libraries (offline)". It is advised that you choose the offline option as it allows you to code without access to the wifi. 
 6. Select the box for the library that you want to install
