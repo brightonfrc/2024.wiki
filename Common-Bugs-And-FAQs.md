@@ -98,3 +98,14 @@ The reason was you have not installed the CTRE Phoenix library. Here's how to fi
 4. Follow the instructions on the installer. When in doubt about whether you need to download one of the options prompted, just download it. There is always an option to uninstall it later. 
 5. Follow the instructions in "Installing a vendor library" to install the vendor library into WPILib VSCode. 
 </details>
+
+## DB/String 0, etc. appears in Shuffleboard/SmartDashboard
+
+Shuffleboard has entries DB/String..., DB/Button..., DB/Slider... that aren't set in my code.
+
+<details><summary><b>Solution</b> (click)</summary><br/>
+
+The reason was that [the Driver Station creates these entries behind the scenes, as explained here](https://mililanirobotics.gitbooks.io/frc-electrical-bible/content/Driver_Station/printing_to_driver_station.html), in their "FRC PC Dashboard" which we aren't using (we are using Shuffleboard instead). You can:
+- Remove the entries from Shuffleboard by selecting them (drag to form a rectangle around them), right-clicking them and clicking "Remove".
+
+</details>
